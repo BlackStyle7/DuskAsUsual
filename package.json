@@ -1,0 +1,27 @@
+{
+  "name": "dusk-as-usual",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.8.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check:pages": "pnpm run build && node scripts/pages.mjs --check",
+    "deploy:pages": "pnpm run build && node scripts/pages.mjs --publish"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "less": "^4.6.0",
+    "typescript": "^6.0.0",
+    "vite": "^8.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+《黄昏照旧》乐器采样署名
+
+钢琴、小提琴原始录音来自 Versilian Studios 的 VSCO 2。
+https://versilian-studios.com/vsco-community/
+大提琴原始录音来自 flcellogrl 的 Real Cello Notes，Freesound #12408。
+https://freesound.org/people/flcellogrl/sounds/12408/
+
+本目录的 22 个 MP3 单音来自 nbrosowsky / tonejs-instruments。
+https://github.com/nbrosowsky/tonejs-instruments/tree/622c2f1c32c8cfce4158ddc3eb26e518ddef37e5
+录音来源清单见上述版本的 sample-source-info.txt。
+MP3 采样采用 Creative Commons Attribution 3.0 Unported (CC BY 3.0) 许可。
+https://creativecommons.org/licenses/by/3.0/
+
+文件仅按乐器和音名重命名，原始音频未改动。场景在播放时对采样移调、裁剪、调整力度、声像与混响。旋律、编排和环境声为本场景创作。

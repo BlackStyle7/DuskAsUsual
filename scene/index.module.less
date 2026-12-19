@@ -1,0 +1,121 @@
+.scene {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	display: grid;
+	place-items: center;
+	overflow: hidden;
+	background: #111326;
+	color: #ffdda2;
+	container-type: size;
+}
+
+.frame {
+	position: relative;
+	container-type: size;
+	width: min(100cqw, 200cqh);
+	height: min(100cqh, 68.75cqw);
+	overflow: hidden;
+}
+
+// 将中心 1600 × 900 完整放入视窗，四周各有 100 单位可展开。
+.art {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	width: min(112.5cqw, 200cqh);
+	aspect-ratio: 18 / 11;
+}
+
+.status {
+	position: absolute;
+	inset: 0;
+	display: grid;
+	place-content: center;
+	justify-items: center;
+	gap: 16px;
+	background: #111326;
+	font: 16px system-ui, sans-serif;
+	letter-spacing: .08em;
+
+	progress { accent-color: #ffbc73; width: min(260px, 70vw); height: 6px; }
+	button { color: #30243c; background: #ffcc90; border: 0; padding: 8px 18px; border-radius: 6px; cursor: pointer; }
+}
+
+.picture, .picture > canvas {
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+
+.credits {
+	position: absolute;
+	right: 1.5%;
+	bottom: 2%;
+	padding: .5em .8em;
+	background: #15162ad9;
+	color: #ffdda2;
+	border-radius: 4px;
+	text-underline-offset: 3px;
+	opacity: 0;
+	transition: opacity .2s;
+
+	&:hover, &:focus-visible { opacity: 1; }
+}
+
+.dialog {
+	box-sizing: border-box;
+	width: min(400px, calc(100vw - 32px));
+	padding: clamp(20px, 4vw, 30px);
+	border: 1px solid #efba8a55;
+	border-radius: 16px;
+	background: linear-gradient(135deg, #353047, #1d2037);
+	color: #fff0d7;
+	box-shadow: 0 16px 60px #0b0c235e;
+
+	&::backdrop {
+		background: #10112563;
+		backdrop-filter: blur(4px);
+	}
+
+	h2 {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		margin: 0;
+		font-size: 20px;
+		font-weight: 600;
+	}
+
+	svg { color: #ffcb8c; }
+	p { margin: 14px 0 24px; color: #dfdce5; font-size: 15px; line-height: 1.8; }
+	div { display: flex; justify-content: flex-end; gap: 12px; }
+	button {
+		padding: 0 24px;
+		min-height: 42px;
+		font-size: 15px;
+		color: #f7e9d6;
+		background: transparent;
+		border: 1px solid #ffffff42;
+		border-radius: 8px;
+		cursor: pointer;
+
+		&:last-child { color: #382336; background: #ffcc90; border-color: transparent; }
+		&:hover { border-color: #fff0d7; filter: brightness(1.08); }
+		&:focus-visible { outline: 2px solid #ffe2af; outline-offset: 3px; }
+	}
+}
+
+.knob {
+	position: absolute;
+	left: calc(100% * 436.87 / 1800);
+	top: calc(100% * 867.71 / 1100);
+	transform: translate(-50%, -50%);
+	width: calc(100% * 48 / 1800);
+	aspect-ratio: 1;
+	border-radius: 50%;
+	cursor: ns-resize;
+
+	&:focus-visible { outline: 2px solid #ffd290; }
+}
